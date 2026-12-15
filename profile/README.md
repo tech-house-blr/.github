@@ -17,6 +17,7 @@ Tech House BLR brings builders, designers, thinkers and tinkerers together to tu
 
 ## Projects
 
+- **[IOMux](https://github.com/tech-house-blr/iomux)**: a GPU manager for people running more than one instance. It checks GPU passthrough readiness and sets up IOMMU and VFIO on Linux. Stable, v1.0.
 - **[Meshwav](https://github.com/tech-house-blr/meshwav)**: private, low-latency audio between your own devices over Tailscale. Work in progress.
 - **[Mesh Pilot](https://github.com/tech-house-blr/meshpilot)**: an open-source, self-hosted console to discover, monitor and control devices across your private mesh VPN. Work in progress.
 - **[CTF Army Knife](https://github.com/tech-house-blr/ctf-army-knife)**: a Swiss army knife for CTFs.
